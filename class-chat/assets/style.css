@@ -1,0 +1,69 @@
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family:-apple-system, BlinkMacSystemFont,"Segoe UI", Roboto, Helvetica, Arial, sans-serif; background:#0b141a; color:#e9edef; height:100vh; overflow:hidden;}
+.app {display:flex; height:100vh; width:100%;}
+.sidebar {width:320px; background:#1d025c; border-right:1px solid #2a3942; padding:20px; display:flex; flex-direction:column;}
+.logo {font-size:24px; font-weight:600; margin-bottom:25px; color:#e9edef;}
+.module {padding:14px 16px; border-radius:12px; margin-bottom:8px; cursor:pointer; font-weight:500; transition:background .2s; color:#e9edef;}
+.module:hover,.module.active {background:#032eb9;}
+.chat-area {flex:1; display:flex; flex-direction:column;}
+.chat-header {height:60px; background:#1d025c; border-bottom:1px solid #2a3942; display:flex; align-items:center; padding:0 20px; font-weight:600; color:#e9edef;}
+.messages {flex:1; padding:20px; background:#000000; overflow-y:auto; display:flex; flex-direction:column; gap:10px;}
+.message {max-width:70%; padding:10px 14px; border-radius:8px; font-size:14px; line-height:1.4; word-wrap:break-word; position:relative;}
+.received {background:#202c33; align-self:flex-start; border-top-left-radius:0; color:#e9edef;}
+.sent {background:#005c4b; align-self:flex-end; border-top-right-radius:0; color:#e9edef;}
+.meta {font-size:11px; color:#2d3d46; text-align:right; margin-top:4px;}
+.ticks {margin-left:4px;}
+.delivered {color:#667781;}
+.seen {color:#5388eb;}
+.message img {max-width:100%; border-radius:6px; margin-top:6px;}
+.file-link {display:inline-block; margin-top:6px; color:#4fc3f7; font-weight:500; text-decoration:none;}
+.chat-input {height:64px; background:#000000; display:flex; align-items:center; padding:0 15px; gap:10px;}
+.chat-input input[type="text"] {flex:1; border:none; outline:none; padding:12px 16px; border-radius:20px; font-size:14px; background:#2a3942; color:#e9edef;}
+.chat-input label {font-size:20px; cursor:pointer; color:#e9edef;}
+.chat-input button {background:#730bb8; color:#fff; border:none; width:42px; height:42px; border-radius:50%; cursor:pointer; font-size:18px;}
+.messages::-webkit-scrollbar {width:6px;}
+.messages::-webkit-scrollbar-thumb {background:rgba(0,0,0,.25); border-radius:10px;}
+@media (max-width:768px) {.sidebar {width:70px; padding:10px;} .logo {font-size:18px; text-align:center;} .module {padding:10px; font-size:12px; text-align:center;}}
+@media (max-width:480px) {.sidebar {display:none;} .message {max-width:85%; font-size:13px;} .chat-header {font-size:14px;}}
+.auth-container {width:350px; margin:80px auto; background:#202c33; padding:30px; border-radius:12px; box-shadow:0 5px 15px rgba(0,0,0,0.3); color:#e9edef;}
+.auth-container h2 {text-align:center; margin-bottom:20px;}
+.auth-container form {display:flex; flex-direction:column; gap:15px;}
+.auth-container input {padding:12px 15px; border-radius:8px; border:none; outline:none; font-size:14px; background:#2a3942; color:#e9edef;}
+.auth-container button {padding:12px; background:#00a884; color:#fff; border:none; border-radius:8px; cursor:pointer; font-size:14px;}
+.auth-container a {color:#4fc3f7; text-decoration:none; font-size:13px; text-align:center;}
+.auth-select {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: #2a3942;
+  color: #e9edef;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  cursor: pointer;
+  
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+  padding-right: 35px;
+}
+
+.auth-select option {
+  background: #202c33;
+  color: #e9edef;
+}
+
+.btn-logout {
+    background-color: #2a3942;
+    color: #e9edef;
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 10px;
+}
+.btn-logout:hover {
+    background-color: #3a4b56;
+}
